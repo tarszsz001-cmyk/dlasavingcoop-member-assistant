@@ -1,17 +1,32 @@
 {
-  "checkedAt": "2026-12-08T02:19:00.496Z",
-  "processed": 0,
-  "unchanged": 8,
-  "changes": [],
-  "impactedDomains": [],
+  "checkedAt": "2026-12-08T23:38:07.914Z",
+  "processed": 1,
+  "unchanged": 7,
+  "changes": [
+    "doc-1e195fe5342f88ab5707"
+  ],
+  "impactedDomains": [
+    "shares",
+    "membership",
+    "resignation",
+    "ordinaryLoan",
+    "emergencyLoan",
+    "qualityOfLife",
+    "specialHousing",
+    "redeemMortgage",
+    "welfare",
+    "deposits",
+    "dividendPatronage",
+    "interest"
+  ],
   "errors": [
     {
       "document": "doc-20120cec8048c1252046",
-      "error": "Command failed: curl --silent --show-error --max-time 25 --max-filesize 12582912 --dump-header /tmp/official-sync-lqUVsm/headers --output /tmp/official-sync-lqUVsm/body --header user-agent: DLASavingCoop-Official-Sync/1.0 --url https://drive.usercontent.google.com/download?id=1hcVCP8NcKw8c-hWvQQFdFxzVrBGcanNN&export=download\ncurl: (63) Maximum file size exceeded\n"
+      "error": "Command failed: curl --silent --show-error --max-time 25 --max-filesize 12582912 --dump-header /tmp/official-sync-vd5LKQ/headers --output /tmp/official-sync-vd5LKQ/body --header user-agent: DLASavingCoop-Official-Sync/1.0 --url https://drive.usercontent.google.com/download?id=1hcVCP8NcKw8c-hWvQQFdFxzVrBGcanNN&export=download\ncurl: (63) Maximum file size exceeded\n"
     },
     {
       "document": "doc-070bc1813f9f44f6a0a8",
-      "error": "Command failed: curl --silent --show-error --max-time 25 --max-filesize 12582912 --dump-header /tmp/official-sync-9khwK5/headers --output /tmp/official-sync-9khwK5/body --header user-agent: DLASavingCoop-Official-Sync/1.0 --url https://drive.usercontent.google.com/download?id=1qDA2FylIDxUQk3d4whSrMDWvq0rpN-Nf&export=download\ncurl: (63) Maximum file size exceeded\n"
+      "error": "Command failed: curl --silent --show-error --max-time 25 --max-filesize 12582912 --dump-header /tmp/official-sync-LPx8xx/headers --output /tmp/official-sync-LPx8xx/body --header user-agent: DLASavingCoop-Official-Sync/1.0 --url https://drive.usercontent.google.com/download?id=1qDA2FylIDxUQk3d4whSrMDWvq0rpN-Nf&export=download\ncurl: (63) Maximum file size exceeded\n"
     },
     {
       "document": "doc-ae58b7e1deb33c8a092f",
